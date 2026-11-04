@@ -86,11 +86,11 @@ I'm a `KDE Plasma` guy, so in this guide, I'll include a guide to set-up `Plasma
 
 + KDE Plasma
 
-	- Install the `plasma` then uninstall `discover`.
+	- Install the `plasma` then uninstall `discover`, `sddm`, `flatpak`.
 
 		```
 		# pacman -S plasma
-		# pacman -R discover
+		# pacman -Rnsc discover sddm discover
 		```
 
 	- KDE Plasma provides a global menu, to have a better integration with `GTK` programs, install `appmenu-gtk-module`:
